@@ -20,8 +20,8 @@ export function FittingLine() {
   const stages: Stage[] = [
     { name: "Choose the cloth", mark: `From ${m.from}`, line: "Walk in; no appointment is needed. You choose the cloth and the details with us." },
     { name: "Measured", mark: `${m.deposit} deposit`, line: `We take your measurements and agree the price, and you pay a ${m.deposit} deposit before we start.` },
-    { name: "First fitting", mark: `Fitting 1 of ${m.fittings}`, line: "You try the suit part-made, and we mark every adjustment on you.", note: "[WEEK OF EACH FITTING TO COME]" },
-    { name: "Second fitting", mark: `Fitting ${m.fittings} of ${m.fittings}`, line: "We make the last checks on the finished suit.", note: "[WEEK OF EACH FITTING TO COME]" },
+    { name: "First fitting", mark: `Fitting 1 of ${m.fittings}`, line: "You try the suit part-made, and we mark every adjustment on you.", note: "The week of this fitting is to come from the shop: [FITTING WEEK]." },
+    { name: "Second fitting", mark: `Fitting ${m.fittings} of ${m.fittings}`, line: "We make the last checks on the finished suit.", note: "The week of this fitting is to come from the shop: [FITTING WEEK]." },
     { name: "Collect", mark: `Usually ${m.weeks}`, line: `You collect the suit and pay the balance, usually ${m.weeks} after your first visit.` },
   ];
   const last = stages.length - 1;

@@ -26,7 +26,7 @@ export function FindMySizes() {
           </tbody>
         </table>
         <p>The jacket size is your chest in inches. The slim fit suits a chest about 8 inches larger than the waist. The tailored fit suits about 6 inches, and the regular fit 4 inches or less. If you are between two sizes, take the larger and we will alter it in the shop.</p>
-        <p className="text-mute">Women's pieces go by UK dress size and kids' pieces by age: [SIZE RANGES].</p>
+        <p className="text-mute">Women's pieces go by UK dress size and kids' pieces by age. The shop's own size ranges are to come: [SIZE RANGES].</p>
       </section>
     </>
   );
@@ -60,7 +60,7 @@ export function MadeToMeasure() {
         <span className="frame w-full max-w-[20rem]"><Engraving art="swatches" title="A bunch of suiting swatches hung from its card, drawn" /></span>
         <div className="col gap-3">
           <p>The cloth you choose sets the price, which we agree with you at your first visit. Prices start at <span className="num">{m.from}</span>.</p>
-          <p className="text-mute">[CLOTH PRICE LIST TO COME]</p>
+          <p className="text-mute">The price of each cloth is to come from the shop: [CLOTH PRICE LIST].</p>
         </div>
       </section>
 
@@ -90,7 +90,7 @@ export function Alterations() {
           <thead><tr><th className="w-1/2 text-right">Alteration</th><th className="w-1/2 text-left">Price</th></tr></thead>
           <tbody>{ALTERATIONS.map((x) => <tr key={x}><td className="text-right">{x}</td><td className="num text-left text-mute">£[PRICE]</td></tr>)}</tbody>
         </table>
-        <p className="text-mute">[USUAL TURNAROUND]</p>
+        <p className="text-mute">How long an alteration usually takes is to come from the shop: [USUAL TURNAROUND].</p>
       </section>
       <section className="wrap col gap-3 pt-14">
         <span className="rule2" aria-hidden="true" />
@@ -148,7 +148,7 @@ export function DeliveryReturns() {
         <h2 className="t-plate">Returns</h2>
         <p className="t-lede">You have {r.days} days to return an item.</p>
         <p>{r.excluded.join(", ").replace(/, ([^,]*)$/, " and $1").replace(/^./, (x) => x.toUpperCase())} cannot be returned. Please try these on in the shop before you buy.</p>
-        <p className="text-mute">[HOW TO SEND A RETURN AND WHEN REFUNDS ARE MADE]</p>
+        <p className="text-mute">How to send a return, and when the refund is made, is to come from the shop: [RETURNS STEPS].</p>
       </section>
     </>
   );

@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { suggestSizes } from "../data/site";
 import { useSizes } from "../lib/sizes";
+import { useKept } from "../lib/kept";
 
 const num = (v: string, lo: number, hi: number) => { const n = Number(v); return v !== "" && n >= lo && n <= hi ? n : null; };
 const LENGTH = { S: "short", R: "regular", L: "long" } as const;
@@ -9,7 +10,8 @@ const LENGTH = { S: "short", R: "regular", L: "long" } as const;
 // Four plain ruled fields, then the answer in words.
 export function SizeFinder() {
   const { sizes, setSizes } = useSizes();
-  const [ft, setFt] = useState(""); const [inch, setInch] = useState(""); const [chest, setChest] = useState(""); const [waist, setWaist] = useState("");
+  // Kept per history entry, so Back to a half-filled form finds it as it was left.
+  const [ft, setFt] = useKept("ft", ""); const [inch, setInch] = useKept("in", ""); const [chest, setChest] = useKept("chest", ""); const [waist, setWaist] = useKept("waist", "");
   const [err, setErr] = useState<Record<string, string>>({});
   const [saved, setSaved] = useState(false);
   const form = useRef<HTMLFormElement>(null);

@@ -172,7 +172,7 @@ export function ProductPage() {
           </div>
           <div className="flex flex-col items-center gap-2">
             <h2 className="t-plate">Cloth and care</h2>
-            <p>[FABRIC COMPOSITION AND CARE]</p>
+            <p className="text-mute">What the cloth is made of and how to care for it is to come from the shop: [FABRIC AND CARE].</p>
           </div>
           {menSuit && (
             <div className="flex flex-col items-center gap-2">
